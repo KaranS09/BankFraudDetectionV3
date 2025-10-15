@@ -1,0 +1,6 @@
+com/abc/fraud/ml/FraudDetectionModel.class
+com/abc/fraud/service/FraudDetectionService.class
+com/abc/fraud/controller/TransactionController.class
+com/abc/fraud/BankFraudDetectionApplication.class
+com/abc/fraud/repository/TransactionRepository.class
+com/abc/fraud/model/Transaction.class

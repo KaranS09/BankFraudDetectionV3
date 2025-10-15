@@ -1,0 +1,6 @@
+/home/karan/Downloads/BankFraudDetectionV2-main/bank-fraud-detection/backend/src/main/java/com/abc/fraud/BankFraudDetectionApplication.java
+/home/karan/Downloads/BankFraudDetectionV2-main/bank-fraud-detection/backend/src/main/java/com/abc/fraud/repository/TransactionRepository.java
+/home/karan/Downloads/BankFraudDetectionV2-main/bank-fraud-detection/backend/src/main/java/com/abc/fraud/ml/FraudDetectionModel.java
+/home/karan/Downloads/BankFraudDetectionV2-main/bank-fraud-detection/backend/src/main/java/com/abc/fraud/model/Transaction.java
+/home/karan/Downloads/BankFraudDetectionV2-main/bank-fraud-detection/backend/src/main/java/com/abc/fraud/service/FraudDetectionService.java
+/home/karan/Downloads/BankFraudDetectionV2-main/bank-fraud-detection/backend/src/main/java/com/abc/fraud/controller/TransactionController.java

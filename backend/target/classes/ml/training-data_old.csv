@@ -1,0 +1,15 @@
+@relation fraud
+
+@attribute amount numeric
+@attribute transactionType {ONLINE,POS,ATM}
+@attribute timeOfDay {day,night}
+@attribute fraud {no,yes}
+
+@data
+1200,ONLINE,night,yes
+50,POS,day,no
+20000,ATM,night,yes
+300,ONLINE,day,no
+8000,POS,night,yes
+400,ATM,day,no
+
